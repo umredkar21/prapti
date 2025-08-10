@@ -1,0 +1,14 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+nav{
+    height: 60px;
+    background-color: aquamarine;
+    display: flex;
+    color: black;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0% 40px;
+
+}
